@@ -21,5 +21,5 @@ HTML5 · CSS3 (variáveis, Grid, Flexbox, media queries) · JavaScript (DOM, Int
 ├── index.html   # conteúdo do site
 ├── style.css    # visual e versão para celular
 ├── script.js    # menu, tema e animações
-└── img/         # foto e imagem do projeto
+└── img/         # foto e imagens dos projetos
 ```
