@@ -94,7 +94,8 @@ body.escuro .botao { color: #0f1424; }
 .card-corpo { padding: 20px; }
 .card-corpo h3 { margin-bottom: 8px; }
 .card-corpo p { color: var(--suave); }
-.link-repo { display: inline-block; margin-top: 14px; color: var(--principal); font-weight: 600; text-decoration: none; }
+.link-repo, .link-site { display: inline-block; margin-top: 14px; color: var(--principal); font-weight: 600; text-decoration: none; }
+.link-site { margin-right: 18px; }
 
 .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
 .tags li {
