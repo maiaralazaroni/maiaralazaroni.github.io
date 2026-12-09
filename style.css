@@ -97,6 +97,17 @@ body.escuro .botao { color: #0f1424; }
 .link-repo, .link-site { display: inline-block; margin-top: 14px; color: var(--principal); font-weight: 600; text-decoration: none; }
 .link-site { margin-right: 18px; }
 
+/* Resultados em destaque dentro do card */
+.resultados { list-style: none; display: grid; gap: 8px; margin-top: 14px; }
+.resultados li {
+  display: flex; align-items: baseline; gap: 10px;
+  padding: 8px 12px; border-radius: 10px;
+  background: var(--fundo); border: 1px solid var(--borda);
+}
+.resultados strong { color: var(--principal); font-size: 1.05rem; white-space: nowrap; }
+.resultados span { color: var(--suave); font-size: .88rem; line-height: 1.4; }
+.card-corpo .conclusao { margin-top: 12px; font-size: .9rem; }
+
 .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
 .tags li {
   background: var(--fundo); border: 1px solid var(--borda); color: var(--texto);
